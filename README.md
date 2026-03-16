@@ -49,9 +49,10 @@
 | PUT     | `/api/produits/{id}`   | Modifier un produit      |
 | DELETE  | `/api/produits/{id}`   | Supprimer un produit     |
 
-```
+---
 
 ### Démonstration vidéo
 
+https://github.com/user-attachments/assets/8e56a69a-8372-4f25-a6bb-1c441474f7a1
 
 ---
